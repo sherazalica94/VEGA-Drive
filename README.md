@@ -1,0 +1,64 @@
+<p align="center"><img src="VEGA-Drive.png" width="84" alt="VEGA Drive logo"></p>
+
+<h1 align="center">VEGA Drive Beta 0.1.0</h1>
+
+<p align="center"><strong>Open a folder from another Windows PC as a read-only drive in File Explorer.</strong></p>
+
+<p align="center"><a href="https://github.com/sherazalica94/VEGA-Drive/releases/download/v0.1.0-beta/VEGA-Drive-Setup.exe"><strong>Download for Windows x64</strong></a> · <a href="#copy-your-first-file">Quick start</a> · <a href="#roman-urdu">Roman Urdu</a> · <a href="#beta-feedback">Send feedback</a></p>
+
+Choose a folder on one computer and send a private invite. The recipient can browse the folder under **This PC** and copy individual files. The original files stay on the sender’s computer. Both PCs must be online during a remote transfer.
+
+## Download for Windows
+
+**Windows 10 and 11 · 64-bit (x64) · Beta 0.1.0**
+
+[Download setup (.exe)](https://github.com/sherazalica94/VEGA-Drive/releases/download/v0.1.0-beta/VEGA-Drive-Setup.exe) · [Download ZIP](https://github.com/sherazalica94/VEGA-Drive/releases/download/v0.1.0-beta/VEGA-Drive-Beta-0.1.0-Windows-x64.zip) · [SHA-256 checksums](https://github.com/sherazalica94/VEGA-Drive/releases/download/v0.1.0-beta/SHA256SUMS.txt) · [Release notes](https://github.com/sherazalica94/VEGA-Drive/releases/tag/v0.1.0-beta)
+
+Install the same version on both PCs. If you choose the ZIP, extract it first. This repository contains the user guide and screenshots. The application source is private.
+
+> [!IMPORTANT]
+> This beta is unsigned. Installation and drive mounting on Windows still need testing. If Windows blocks the installer, keep security protections enabled. Report the warning without sharing personal details. Test with a non-sensitive sample folder first.
+
+| Setup on both PCs | Connect on the receiving PC |
+| :---: | :---: |
+| ![Setup with optional Tailscale access and desktop shortcut](Setup.png) | ![Connect a drive using a private invite and an available drive letter](Connect.png) |
+
+## Choose your connection
+
+| Where are the PCs? | What to do |
+| --- | --- |
+| Same trusted Wi-Fi or Ethernet network | Turn off **Remote access with Tailscale** during setup. The PCs must be able to reach one another. |
+| Different locations | Enable **Remote access with Tailscale** and join both PCs to the same trusted Tailscale network. Check its access rules. Remote transfers use internet data and depend on the available upload and download speeds. |
+
+Setup checks for **Python 3.13 x64 with Tk**, **rclone** and **WinFsp**. It can install missing components with WinGet after approval. Internet access is needed for these downloads. The app uses English controls and includes guidance in Roman Urdu.
+
+## Copy your first file
+
+1. **Run setup on both PCs.** Choose **Install & open**, then try **Test drive**. This local test uses a temporary sample file on one PC.
+2. On the sending PC, choose **Share folder → Browse**, select a folder with one sample file, choose the correct private network and select **1 hour**. Click **Start sharing** and confirm.
+3. On the sending PC, click **Copy invite**. Send the code privately to the intended person. Anyone with the code and network access could read the entire folder, including subfolders and hidden files.
+4. On the receiving PC, select **Connect drive → Paste → Check link**. Once the link is verified, select **Connect drive → Open drive**. In **This PC**, look for `R:` or another available drive letter.
+5. On the receiving PC, copy the file to a local folder and open the copy. The shared drive is read-only.
+6. On the sending PC, choose **Stop sharing** when finished. For a saved connection, **Stop & forget** on the sender stops sharing and clears automatic startup.
+
+Keep both PCs awake, signed in and running VEGA Drive while copying. A disconnected drive may reconnect, but an interrupted file copy needs to be checked and restarted manually.
+
+## Sharing controls
+
+- **Temporary invites** last 1, 4, 12 or 24 hours. Closing the sender’s app ends the session.
+- **Auto at sign-in** keeps a saved share available across sign-ins. Use this only for a trusted recipient. The receiving PC can reconnect at sign-in.
+- **Read-only SFTP** lets a recipient browse and copy the selected folder. Keep private files outside that folder. Avoid sharing a folder with links, junctions or cloud placeholders.
+
+## Roman Urdu
+
+Dono PCs par setup ke baad **Test drive** chalayein. Ek hi Wi-Fi par Tailscale ka option band kar sakte hain. Door ke PCs ke liye dono ko ek hi trusted Tailscale network mein connect karein.
+
+Pehle PC par **Share folder** mein sample folder chunein. **1 hour** select karke **Start sharing → Copy invite** dabayein. Code sirf doosre shakhs ko private message mein bhejein.
+
+Doosre PC par **Connect drive → Paste → Check link → Connect drive** dabayein. **This PC** mein nayi drive khol kar file apne local folder mein copy karein. Kaam khatam hone par pehle PC se sharing band karein.
+
+## Beta feedback
+
+[Open a new issue](https://github.com/sherazalica94/VEGA-Drive/issues/new) for a setup problem, a bug or a feature request. Mention your Windows version, connection type, the step you tried, and what happened. Please remove invite codes, personal details, file names and network addresses from screenshots.
+
+For a sensitive issue, follow the [security reporting guide](SECURITY.md). See the [release history](CHANGELOG.md) for test coverage and known limitations.
