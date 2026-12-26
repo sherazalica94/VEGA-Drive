@@ -1,23 +1,31 @@
 <p align="center"><img src="VEGA-Drive.png" width="84" alt="VEGA Drive logo"></p>
 
-<h1 align="center">VEGA Drive Beta 0.1.0</h1>
+<h1 align="center">VEGA Drive Beta 0.1.2</h1>
 
 <p align="center"><strong>Open a folder from another Windows PC as a read-only drive in File Explorer.</strong></p>
 
-<p align="center"><a href="https://github.com/sherazalica94/VEGA-Drive/releases/download/v0.1.0-beta/VEGA-Drive-Setup.exe"><strong>Download for Windows x64</strong></a> · <a href="#copy-your-first-file">Quick start</a> · <a href="#roman-urdu">Roman Urdu</a> · <a href="#beta-feedback">Send feedback</a></p>
+<p align="center"><a href="https://github.com/sherazalica94/VEGA-Drive/releases/download/v0.1.2-beta/VEGA-Drive-Setup.exe"><strong>Download for Windows x64</strong></a> · <a href="#copy-your-first-file">Quick start</a> · <a href="#roman-urdu">Roman Urdu</a> · <a href="#beta-feedback">Send feedback</a></p>
 
 Choose a folder on one computer and send a private invite. The recipient can browse the folder under **This PC** and copy individual files. The original files stay on the sender’s computer. Both PCs must be online during a remote transfer.
 
 ## Download for Windows
 
-**Windows 10 and 11 · 64-bit (x64) · Beta 0.1.0**
+**Windows 10 and 11 · 64-bit (x64) · Beta 0.1.2**
 
-[Download setup (.exe)](https://github.com/sherazalica94/VEGA-Drive/releases/download/v0.1.0-beta/VEGA-Drive-Setup.exe) · [Download ZIP](https://github.com/sherazalica94/VEGA-Drive/releases/download/v0.1.0-beta/VEGA-Drive-Beta-0.1.0-Windows-x64.zip) · [SHA-256 checksums](https://github.com/sherazalica94/VEGA-Drive/releases/download/v0.1.0-beta/SHA256SUMS.txt) · [Release notes](https://github.com/sherazalica94/VEGA-Drive/releases/tag/v0.1.0-beta)
+[Download setup (.exe)](https://github.com/sherazalica94/VEGA-Drive/releases/download/v0.1.2-beta/VEGA-Drive-Setup.exe) · [Download ZIP](https://github.com/sherazalica94/VEGA-Drive/releases/download/v0.1.2-beta/VEGA-Drive-Beta-0.1.2-Windows-x64.zip) · [SHA-256 checksums](https://github.com/sherazalica94/VEGA-Drive/releases/download/v0.1.2-beta/SHA256SUMS.txt) · [Release notes](https://github.com/sherazalica94/VEGA-Drive/releases/tag/v0.1.2-beta)
+
+**Updating from Beta 0.1.1** — Choose **Updates → Check & install now** or wait for the automatic check at startup or every six hours. Once installed, finish any transfers, exit VEGA Drive and reopen it. Beta 0.1.0 requires a manual upgrade.
 
 Install the same version on both PCs. If you choose the ZIP, extract it first. This repository contains the user guide and screenshots. The application source is private.
 
 > [!IMPORTANT]
 > This beta is unsigned. Installation and drive mounting on Windows still need testing. If Windows blocks the installer, keep security protections enabled. Report the warning without sharing personal details. Test with a non-sensitive sample folder first.
+
+## Connection and transfer status
+
+Choose **Tailscale → Open Tailscale** to open the installed Windows client from VEGA Drive. The two computer icons show the sender and receiver. A private address appears when a device name is unavailable. A moving document indicates file activity, including previews. **Idle** means the computers are still connected with no recent file reads.
+
+*These screenshots show the earlier Beta 0.1.0 interface.*
 
 | Setup on both PCs | Connect on the receiving PC |
 | :---: | :---: |
@@ -30,7 +38,7 @@ Install the same version on both PCs. If you choose the ZIP, extract it first. T
 | Same trusted Wi-Fi or Ethernet network | Turn off **Remote access with Tailscale** during setup. The PCs must be able to reach one another. |
 | Different locations | Enable **Remote access with Tailscale** and join both PCs to the same trusted Tailscale network. Check its access rules. Remote transfers use internet data and depend on the available upload and download speeds. |
 
-Setup checks for **Python 3.13 x64 with Tk**, **rclone** and **WinFsp**. It can install missing components with WinGet after approval. Internet access is needed for these downloads. The app uses English controls and includes guidance in Roman Urdu.
+Setup checks for **Python 3.13 x64 with Tk**, **rclone** and **WinFsp**. It can install missing components with WinGet after approval. Internet access is needed for these downloads. The app uses English controls. This page also includes a Roman Urdu guide.
 
 ## Copy your first file
 
@@ -61,4 +69,4 @@ Doosre PC par **Connect drive → Paste → Check link → Connect drive** dabay
 
 [Open a new issue](https://github.com/sherazalica94/VEGA-Drive/issues/new) for a setup problem, a bug or a feature request. Mention your Windows version, connection type, the step you tried, and what happened. Please remove invite codes, personal details, file names and network addresses from screenshots.
 
-For a sensitive issue, follow the [security reporting guide](SECURITY.md). See the [release history](CHANGELOG.md) for test coverage and known limitations.
+For a sensitive issue, follow the [security reporting guide](SECURITY.md). See the [release history](https://github.com/sherazalica94/VEGA-Drive/releases) for test coverage and known limitations.
